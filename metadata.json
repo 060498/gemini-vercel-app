@@ -1,0 +1,7 @@
+{
+  "name": "Topic-Focused AI Trainer",
+  "description": "A professional AI-powered platform to train custom bots on specific knowledge bases, allowing for contextual image analysis and specialized message drafting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

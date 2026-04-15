@@ -1,0 +1,20 @@
+
+{
+  "name": "Cloud Brain AI Trainer",
+  "short_name": "Brain AI",
+  "id": "cloud-brain-ai-final",
+  "description": "Hệ thống huấn luyện AI chuyên nghiệp trên máy tính",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2103/2103633.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
